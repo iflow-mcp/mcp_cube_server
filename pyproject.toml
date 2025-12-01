@@ -1,5 +1,5 @@
 [project]
-name = "mcp_cube_server"
+name = "iflow-mcp_mcp_cube_server"
 version = "0.0.2"
 description = "MCP server for interfacing with Cube.dev REST API"
 readme = "README.md"
